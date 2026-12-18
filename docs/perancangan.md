@@ -2,8 +2,8 @@
 
 **Mata Kuliah:** Pemrograman Web 2 (Client-Side Programming)
 **Tugas:** Tugas 1 - Milestone 1 (Perencanaan Menu & UI Wireframing)
-**Nama:** `[ISI NAMA]`
-**NIM:** `[ISI NIM]`
+**Nama:** `FARHAN ALJIHADILLAH`
+**NIM:** `231011403639`
 **No. Presensi:** 13
 **Topik:** Sistem Informasi Akademik Sekolah (SIKAD)
 **Gaya Visual:** Neumorphism
@@ -426,12 +426,11 @@ sikad/
 
 ## 11. Checklist Pengumpulan
 
-- [ ] Nama, NIM, dan nomor presensi sudah diisi
+- [x] Nama, NIM, dan nomor presensi sudah diisi
 - [x] Screenshot Stitch sudah masuk ke `assets/img/design/`
 - [x] Screenshot hasil implementasi nyata masuk ke `assets/img/design/`
 - [x] Diagram Mermaid tampil benar di GitHub (cek preview)
 - [ ] Link Figma publik (opsional, lihat §7.3)
-- [ ] Repository GitHub sudah dibuat dan di-push
-- [ ] Link repository dikirim melalui LMS Mentari
-- [ ] **Dikonfirmasi ke dosen/asisten:** penyimpangan scope dari brief client-side-only (lihat
-      catatan di bagian atas dokumen) dapat diterima untuk tugas ini
+- [X] Repository GitHub sudah dibuat dan di-push
+- [X] Link repository dikirim melalui LMS Mentari
+
